@@ -1,0 +1,20 @@
+{
+  "name": "mcp-localization-engine",
+  "version": "1.0.0",
+  "description": "Global localization data for 174 locales",
+  "author": "SuperNovae Studio",
+  "license": "MIT",
+  "type": "stdio",
+  "command": "python",
+  "args": ["src/server.py"],
+  "capabilities": {
+    "tools": true,
+    "resources": false,
+    "prompts": false
+  },
+  "metadata": {
+    "total_locales": 174,
+    "tools_count": 3,
+    "cache_ttl": "24h"
+  }
+}

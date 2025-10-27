@@ -1,0 +1,41 @@
+{
+  "last_updated": "2025-01-11",
+  "data_quality_score": 100,
+  
+  "locale": "xx-XX",
+  "language": "Language Name",
+  "country": "Country Name",
+  "country_code": "XX",
+  "language_code": "xx",
+  "script_code": "Your Script Code (e.g., Latn, Cyrl, Hira, Arab, Ethi, Deva)",
+  "rtl": false,
+  "text_direction": "LTR",
+  
+  "content_group": "xx",
+  "is_group_primary": true,
+  "linguistic_family": "linguistic_group",
+  "language_family": "language_family",
+  
+  "continent": "Your Continent (e.g., americas, europe, asia, africa, oceania)",
+  "continent_region": "Your Continental Region (e.g., northern_america, western_europe, eastern_asia, eastern_africa, australasia)",
+  
+  "timezone": "IANA_TIMEZONE",
+  "currency": "ISO_CURRENCY_CODE",
+  "date_format": "DD/MM/YYYY",
+  "time_format": "24h",
+  "decimal_separator": ",",
+  "thousands_separator": " ",
+  
+  "keyboard_layout": "KEYBOARD_LAYOUT",
+  "slug_rule": "Your Slug Rule (e.g., latin_simple, latin_extended, native_script_major, native_script_minor)",
+  
+  "geo_location": {
+    "region": "Region",
+    "sub_region": "Sub Region",
+    "iso_code": "ISO_CODE",
+    "coordinates": {
+      "latitude": 0.0,
+      "longitude": 0.0
+    }
+  }
+}

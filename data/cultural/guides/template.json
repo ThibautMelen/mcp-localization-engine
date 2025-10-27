@@ -1,0 +1,45 @@
+{
+  "locale_code": "LOCALE_CODE",
+  "locale_name": "Locale Display Name",
+  "cultural_values": [
+    "Value 1",
+    "Value 2",
+    "Value 3"
+  ],
+  "communication_style": {
+    "directness": "Level of directness",
+    "formality": "Level of formality",
+    "humor": "Type of humor",
+    "personal_space": "Personal space preferences",
+    "greeting": "Common greeting style"
+  },
+  "local_references": [
+    {
+      "type": "historical",
+      "name": "Reference Name",
+      "description": "Description of the reference"
+    }
+  ],
+  "tone_preferences": {
+    "formal": "Formal tone example",
+    "business": "Business tone example",
+    "casual": "Casual tone example",
+    "friendly": "Friendly tone example"
+  },
+  "adaptation_rules": {
+    "do": [
+      "Do this",
+      "Do that"
+    ],
+    "dont": [
+      "Don't do this",
+      "Don't do that"
+    ]
+  },
+  "market_insights": {
+    "digital_adoption": "Level",
+    "preferred_platforms": ["Platform 1", "Platform 2"],
+    "payment_methods": ["Method 1", "Method 2"],
+    "shopping_behavior": "Shopping behavior description"
+  }
+}

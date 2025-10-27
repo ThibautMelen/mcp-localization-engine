@@ -1,0 +1,22 @@
+{
+  "locale_code": "en-US",
+  "locale_name": "English (United States)",
+  "cultural_values": [
+    "Individualism",
+    "Innovation",
+    "Directness",
+    "Optimism"
+  ],
+  "communication_style": {
+    "directness": "Very direct",
+    "formality": "Low"
+  },
+  "tone_preferences": {
+    "business": "Professional but friendly",
+    "casual": "Very informal"
+  },
+  "adaptation_rules": {
+    "avoid": ["Excessive formality"],
+    "emphasize": ["Speed", "Convenience"]
+  }
+}

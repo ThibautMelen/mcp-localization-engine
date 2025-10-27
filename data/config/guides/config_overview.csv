@@ -1,0 +1,175 @@
+locale,language,country,country_code,language_code,script_code,rtl,text_direction,content_group,is_group_primary,linguistic_family,language_family,continent,continent_region,timezone,currency,date_format,time_format,decimal_separator,thousands_separator,keyboard_layout,slug_rule,region,sub_region,iso_code,latitude,longitude
+af-ZA,Indo-European,South Africa,ZA,af,Latn,false,LTR,af,true,Indo-European,Indo-European,africa,southern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Southern Africa,ZA,0.0,0.0
+am-ET,Afro-Asiatic,Ethiopia,ET,am,Ethi,false,LTR,am,true,Afro-Asiatic,Afro-Asiatic,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Eastern Africa,ET,0.0,0.0
+ar-AE,Afro-Asiatic,United Arab Emirates,AE,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,AE,0.0,0.0
+ar-BH,Afro-Asiatic,Bahrain,BH,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,BH,0.0,0.0
+ar-DZ,Afro-Asiatic,Algeria,DZ,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,africa,northern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Africa,Northern Africa,DZ,0.0,0.0
+ar-EG,Arabic,Egypt,EG,ar,Arab,true,RTL,ar,false,semitic,Afro-Asiatic,africa,northern_africa,Africa/Cairo,EGP,DD/MM/YYYY,24h,.,",",Arabic,native_script_major,Africa,Northern Africa,EG,26.0975,30.0444
+ar-JO,Afro-Asiatic,Jordan,JO,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,JO,0.0,0.0
+ar-KW,Afro-Asiatic,Kuwait,KW,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,KW,0.0,0.0
+ar-LB,Afro-Asiatic,Lebanon,LB,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,LB,0.0,0.0
+ar-MA,Afro-Asiatic,Morocco,MA,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,africa,northern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Africa,Northern Africa,MA,0.0,0.0
+ar-OM,Afro-Asiatic,Oman,OM,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,OM,0.0,0.0
+ar-QA,Afro-Asiatic,Qatar,QA,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,QA,0.0,0.0
+ar-SA,Afro-Asiatic,Saudi Arabia,SA,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,SA,0.0,0.0
+ar-TN,Afro-Asiatic,Tunisia,TN,ar,Arab,true,RTL,ar,true,Afro-Asiatic,Afro-Asiatic,africa,northern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Northern Africa,TN,0.0,0.0
+as-IN,Indo-European,India,IN,as,Beng,false,LTR,as,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Southern Asia,IN,0.0,0.0
+be-BY,Indo-European,Belarus,BY,be,Cyrl,false,LTR,be,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,native_script_major,Europe,Eastern Europe,BY,0.0,0.0
+bg-BG,Indo-European,Bulgaria,BG,bg,Cyrl,false,LTR,bg,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,native_script_major,Europe,Eastern Europe,BG,0.0,0.0
+bn-BD,Indo-European,Bangladesh,BD,bn,Beng,false,LTR,bn,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,BD,0.0,0.0
+bn-IN,Indo-European,India,IN,bn,Beng,false,LTR,bn,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+bs-BA,Indo-European,Bosnia and Herzegovina,BA,bs,Latn,false,LTR,bs,false,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,BA,0.0,0.0
+ca-AD,Indo-European,Andorra,AD,ca,Latn,false,LTR,ca,false,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,AD,0.0,0.0
+ca-ES,Indo-European,Spain,ES,ca,Latn,false,LTR,ca,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,ES,0.0,0.0
+cs-CZ,Indo-European,Czech Republic,CZ,cs,Latn,false,LTR,cs,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Eastern Europe,CZ,0.0,0.0
+cy-GB,Indo-European,United Kingdom,GB,cy,Latn,false,LTR,cy,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,GB,0.0,0.0
+da-DK,Indo-European,Denmark,DK,da,Latn,false,LTR,da,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,DK,0.0,0.0
+de-AT,Indo-European,Austria,AT,de,Latn,false,LTR,de,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,AT,0.0,0.0
+de-CH,Indo-European,Switzerland,CH,de,Latn,false,LTR,de,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,CH,0.0,0.0
+de-DE,German,Germany,DE,de,Latn,false,LTR,de,true,germanic,Indo-European,europe,western_europe,Europe/Berlin,EUR,DD.MM.YYYY,24h,",",.,QWERTZ,latin_extended,Europe,Western Europe,DE,51.1657,10.4515
+el-GR,Indo-European,Greece,GR,el,Grek,false,LTR,el,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,native_script_major,Europe,Southern Europe,GR,0.0,0.0
+en-AE,Indo-European,United Arab Emirates,AE,en,Latn,false,LTR,en,false,Indo-European,Indo-European,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Western Asia,AE,0.0,0.0
+en-AU,Indo-European,Australia,AU,en,Latn,false,LTR,en,true,Indo-European,Indo-European,oceania,australia_new_zealand,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Oceania,Australia New Zealand,AU,0.0,0.0
+en-BB,Indo-European,Barbados,BB,en,Latn,false,LTR,en,true,Indo-European,Indo-European,americas,caribbean,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Americas,Caribbean,BB,0.0,0.0
+en-BH,Indo-European,Bahrain,BH,en,Latn,false,LTR,en,false,Indo-European,Indo-European,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Western Asia,BH,0.0,0.0
+en-BW,Indo-European,Botswana,BW,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,southern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Southern Africa,BW,0.0,0.0
+en-BZ,Indo-European,Belize,BZ,en,Latn,false,LTR,en,true,Indo-European,Indo-European,americas,central_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Americas,Central America,BZ,0.0,0.0
+en-CA,Indo-European,Canada,CA,en,Latn,false,LTR,en,true,Indo-European,Indo-European,americas,northern_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Americas,Northern America,CA,0.0,0.0
+en-GB,English,United Kingdom,GB,en,Latn,false,LTR,en,false,germanic,Indo-European,europe,northern_europe,Europe/London,GBP,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Europe,Northern Europe,GB,55.3781,-3.436
+en-GH,Indo-European,Ghana,GH,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Western Africa,GH,0.0,0.0
+en-HK,Indo-European,Hong Kong,HK,en,Latn,false,LTR,en,false,Indo-European,Indo-European,asia,eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Eastern Asia,HK,0.0,0.0
+en-IE,Indo-European,Ireland,IE,en,Latn,false,LTR,en,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_simple,Europe,Northern Europe,IE,0.0,0.0
+en-IN,Indo-European,India,IN,en,Latn,false,LTR,en,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Southern Asia,IN,0.0,0.0
+en-JM,Indo-European,Jamaica,JM,en,Latn,false,LTR,en,true,Indo-European,Indo-European,americas,caribbean,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Americas,Caribbean,JM,0.0,0.0
+en-KE,Indo-European,Kenya,KE,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Eastern Africa,KE,0.0,0.0
+en-KW,Indo-European,Kuwait,KW,en,Latn,false,LTR,en,false,Indo-European,Indo-European,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Western Asia,KW,0.0,0.0
+en-MU,Indo-European,Mauritius,MU,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Eastern Africa,MU,0.0,0.0
+en-MY,Indo-European,Malaysia,MY,en,Latn,false,LTR,en,true,Indo-European,Indo-European,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,South Eastern Asia,MY,0.0,0.0
+en-NG,Indo-European,Nigeria,NG,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Western Africa,NG,0.0,0.0
+en-NZ,Indo-European,New Zealand,NZ,en,Latn,false,LTR,en,true,Indo-European,Indo-European,oceania,australia_new_zealand,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Oceania,Australia New Zealand,NZ,0.0,0.0
+en-PH,Indo-European,Philippines,PH,en,Latn,false,LTR,en,true,Indo-European,Indo-European,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,South Eastern Asia,PH,0.0,0.0
+en-PK,Indo-European,Pakistan,PK,en,Latn,false,LTR,en,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Southern Asia,PK,0.0,0.0
+en-QA,Indo-European,Qatar,QA,en,Latn,false,LTR,en,false,Indo-European,Indo-European,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Western Asia,QA,0.0,0.0
+en-SA,Indo-European,Saudi Arabia,SA,en,Latn,false,LTR,en,false,Indo-European,Indo-European,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Western Asia,SA,0.0,0.0
+en-SG,Indo-European,Singapore,SG,en,Latn,false,LTR,en,true,Indo-European,Indo-European,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,South Eastern Asia,SG,0.0,0.0
+en-TT,Indo-European,Trinidad and Tobago,TT,en,Latn,false,LTR,en,true,Indo-European,Indo-European,americas,caribbean,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Americas,Caribbean,TT,0.0,0.0
+en-TZ,Indo-European,Tanzania,TZ,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Eastern Africa,TZ,0.0,0.0
+en-UG,Indo-European,Uganda,UG,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Eastern Africa,UG,0.0,0.0
+en-US,English,United States,US,en,Latn,false,LTR,en,true,germanic,Indo-European,americas,northern_america,America/New_York,USD,MM/DD/YYYY,12h,.,",",QWERTY,latin_simple,Americas,North America,US,39.8283,-98.5795
+en-ZA,Indo-European,South Africa,ZA,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,southern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Southern Africa,ZA,0.0,0.0
+en-ZM,Indo-European,Zambia,ZM,en,Latn,false,LTR,en,true,Indo-European,Indo-European,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Eastern Africa,ZM,0.0,0.0
+es-AR,Indo-European,Argentina,AR,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,AR,0.0,0.0
+es-BO,Indo-European,Bolivia,BO,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,BO,0.0,0.0
+es-CL,Indo-European,Chile,CL,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,CL,0.0,0.0
+es-CO,Indo-European,Colombia,CO,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,CO,0.0,0.0
+es-CR,Indo-European,Costa Rica,CR,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,central_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Central America,CR,0.0,0.0
+es-DO,Indo-European,Dominican Republic,DO,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,caribbean,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Caribbean,DO,0.0,0.0
+es-EC,Indo-European,Ecuador,EC,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,EC,0.0,0.0
+es-ES,Indo-European,Spain,ES,es,Latn,false,LTR,es,false,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,ES,0.0,0.0
+es-GT,Indo-European,Guatemala,GT,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,central_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Central America,GT,0.0,0.0
+es-HN,Indo-European,Honduras,HN,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,central_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Central America,HN,0.0,0.0
+es-MX,Spanish,Mexico,MX,es,Latn,false,LTR,es,true,romance,Indo-European,americas,central_america,America/Mexico_City,MXN,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Central America,MX,23.6345,-102.5528
+es-PA,Indo-European,Panama,PA,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,central_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Central America,PA,0.0,0.0
+es-PE,Indo-European,Peru,PE,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,PE,0.0,0.0
+es-PR,Indo-European,Puerto Rico,PR,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,caribbean,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Caribbean,PR,0.0,0.0
+es-PY,Indo-European,Paraguay,PY,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,PY,0.0,0.0
+es-SV,Indo-European,El Salvador,SV,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,central_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Central America,SV,0.0,0.0
+es-UY,Indo-European,Uruguay,UY,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,UY,0.0,0.0
+es-VE,Indo-European,Venezuela,VE,es,Latn,false,LTR,es,false,Indo-European,Indo-European,americas,south_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,South America,VE,0.0,0.0
+et-EE,Uralic,Estonia,EE,et,Latn,false,LTR,et,false,Uralic,Uralic,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,EE,0.0,0.0
+eu-ES,Basque,Spain,ES,eu,Latn,false,LTR,eu,true,Basque,Basque,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,ES,0.0,0.0
+fa-IR,Indo-European,Iran,IR,fa,Arab,true,RTL,fa,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IR,0.0,0.0
+fi-FI,Uralic,Finland,FI,fi,Latn,false,LTR,fi,true,Uralic,Uralic,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,FI,0.0,0.0
+fo-FO,Indo-European,Faroe Islands,FO,fo,Latn,false,LTR,fo,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,FO,0.0,0.0
+fr-BE,Indo-European,Belgium,BE,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,BE,0.0,0.0
+fr-BF,Indo-European,Burkina Faso,BF,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Western Africa,BF,0.0,0.0
+fr-BJ,Indo-European,Benin,BJ,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Western Africa,BJ,0.0,0.0
+fr-CA,Indo-European,Canada,CA,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,americas,northern_america,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Americas,Northern America,CA,0.0,0.0
+fr-CD,Indo-European,Democratic Republic of the Congo,CD,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,central_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Central Africa,CD,0.0,0.0
+fr-CF,Indo-European,Central African Republic,CF,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,central_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Central Africa,CF,0.0,0.0
+fr-CG,Indo-European,Republic of the Congo,CG,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,central_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Central Africa,CG,0.0,0.0
+fr-CH,Indo-European,Switzerland,CH,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,CH,0.0,0.0
+fr-CI,Indo-European,Côte d'Ivoire,CI,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Western Africa,CI,0.0,0.0
+fr-CM,Indo-European,Cameroon,CM,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,central_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Central Africa,CM,0.0,0.0
+fr-DZ,Indo-European,Algeria,DZ,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,northern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Northern Africa,DZ,0.0,0.0
+fr-FR,French,France,FR,fr,Latn,false,LTR,fr,true,romance,Indo-European,europe,western_europe,Europe/Paris,EUR,DD/MM/YYYY,24h,",", ,AZERTY,latin_extended,Europe,Western Europe,FR,46.2276,2.2137
+fr-GA,Indo-European,Gabon,GA,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,central_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Central Africa,GA,0.0,0.0
+fr-LU,Indo-European,Luxembourg,LU,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,LU,0.0,0.0
+fr-MA,Indo-European,Morocco,MA,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,northern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Northern Africa,MA,0.0,0.0
+fr-MC,Indo-European,Monaco,MC,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,MC,0.0,0.0
+fr-ML,Indo-European,Mali,ML,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Western Africa,ML,0.0,0.0
+fr-NE,Indo-European,Niger,NE,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Western Africa,NE,0.0,0.0
+fr-SN,Indo-European,Senegal,SN,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Western Africa,SN,0.0,0.0
+fr-TD,Indo-European,Chad,TD,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,central_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Central Africa,TD,0.0,0.0
+fr-TG,Indo-European,Togo,TG,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Western Africa,TG,0.0,0.0
+fr-TN,Indo-European,Tunisia,TN,fr,Latn,false,LTR,fr,false,Indo-European,Indo-European,africa,northern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Northern Africa,TN,0.0,0.0
+ga-IE,Indo-European,Ireland,IE,ga,Latn,false,LTR,ga,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,IE,0.0,0.0
+gd-GB,Indo-European,United Kingdom,GB,gd,Latn,false,LTR,gd,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,GB,0.0,0.0
+gl-ES,Indo-European,Spain,ES,gl,Latn,false,LTR,gl,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,ES,0.0,0.0
+gu-IN,Indo-European,India,IN,gu,Gujr,false,LTR,gu,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+ha-NG,Afro-Asiatic,Nigeria,NG,ha,Latn,false,LTR,ha,true,Afro-Asiatic,Afro-Asiatic,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Western Africa,NG,0.0,0.0
+he-IL,Afro-Asiatic,Israel,IL,he,Hebr,true,RTL,he,true,Afro-Asiatic,Afro-Asiatic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,IL,0.0,0.0
+hi-IN,Indo-European,India,IN,hi,Deva,false,LTR,hi,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+hr-HR,Indo-European,Croatia,HR,hr,Latn,false,LTR,hr,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,HR,0.0,0.0
+ht-HT,Indo-European,Haiti,HT,ht,Latn,false,LTR,ht,false,Indo-European,Indo-European,americas,caribbean,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Americas,Caribbean,HT,0.0,0.0
+hu-HU,Uralic,Hungary,HU,hu,Latn,false,LTR,hu,true,Uralic,Uralic,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Eastern Europe,HU,0.0,0.0
+hy-AM,Indo-European,Armenia,AM,hy,Armn,false,LTR,hy,true,Indo-European,Indo-European,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,AM,0.0,0.0
+id-ID,Austronesian,Indonesia,ID,id,Latn,false,LTR,id,true,Austronesian,Austronesian,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,South Eastern Asia,ID,0.0,0.0
+ig-NG,Niger-Congo,Nigeria,NG,ig,Latn,false,LTR,ig,true,Niger-Congo,Niger-Congo,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Western Africa,NG,0.0,0.0
+is-IS,Indo-European,Iceland,IS,is,Latn,false,LTR,is,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,IS,0.0,0.0
+it-CH,Indo-European,Switzerland,CH,it,Latn,false,LTR,it,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,CH,0.0,0.0
+it-IT,Indo-European,Italy,IT,it,Latn,false,LTR,it,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,IT,0.0,0.0
+ja-JP,Japanese,Japan,JP,ja,Hira,false,LTR,ja,true,japonic,Japonic,asia,eastern_asia,Asia/Tokyo,JPY,YYYY/MM/DD,24h,.,",",QWERTY,native_script_major,Asia,Eastern Asia,JP,36.2048,138.2529
+jv-ID,Austronesian,Indonesia,ID,jv,Latn,false,LTR,jv,false,Austronesian,Austronesian,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,South Eastern Asia,ID,0.0,0.0
+ka-GE,Kartvelian,Georgia,GE,ka,Geor,false,LTR,ka,true,Kartvelian,Kartvelian,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Western Asia,GE,0.0,0.0
+kk-KZ,Turkic,Kazakhstan,KZ,kk,Cyrl,false,LTR,kk,true,Turkic,Turkic,asia,central_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Central Asia,KZ,0.0,0.0
+km-KH,Austroasiatic,Cambodia,KH,km,Khmr,false,LTR,km,true,Austroasiatic,Austroasiatic,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,South Eastern Asia,KH,0.0,0.0
+kn-IN,Dravidian,India,IN,kn,Knda,false,LTR,kn,true,Dravidian,Dravidian,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+ko-KR,Koreanic,South Korea,KR,ko,Hang,false,LTR,ko,true,Koreanic,Koreanic,asia,eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Eastern Asia,KR,0.0,0.0
+lo-LA,Tai-Kadai,Laos,LA,lo,Laoo,false,LTR,lo,true,Tai-Kadai,Tai-Kadai,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,South Eastern Asia,LA,0.0,0.0
+lt-LT,Indo-European,Lithuania,LT,lt,Latn,false,LTR,lt,false,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,LT,0.0,0.0
+lv-LV,Indo-European,Latvia,LV,lv,Latn,false,LTR,lv,false,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,LV,0.0,0.0
+mk-MK,Indo-European,North Macedonia,MK,mk,Cyrl,false,LTR,mk,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,native_script_major,Europe,Southern Europe,MK,0.0,0.0
+ml-IN,Dravidian,India,IN,ml,Mlym,false,LTR,ml,true,Dravidian,Dravidian,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+mn-MN,Mongolic,Mongolia,MN,mn,Cyrl,false,LTR,mn,true,Mongolic,Mongolic,asia,eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Eastern Asia,MN,0.0,0.0
+mr-IN,Indo-European,India,IN,mr,Deva,false,LTR,mr,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+ms-MY,Austronesian,Malaysia,MY,ms,Latn,false,LTR,ms,true,Austronesian,Austronesian,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,South Eastern Asia,MY,0.0,0.0
+mt-MT,Afro-Asiatic,Malta,MT,mt,Latn,false,LTR,mt,true,Afro-Asiatic,Afro-Asiatic,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,MT,0.0,0.0
+my-MM,Sino-Tibetan,Myanmar,MM,my,Mymr,false,LTR,my,true,Sino-Tibetan,Sino-Tibetan,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,South Eastern Asia,MM,0.0,0.0
+nb-NO,Indo-European,Norway,NO,nb,Latn,false,LTR,nb,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,NO,0.0,0.0
+ne-NP,Indo-European,Nepal,NP,ne,Deva,false,LTR,ne,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,NP,0.0,0.0
+nl-NL,Indo-European,Netherlands,NL,nl,Latn,false,LTR,nl,false,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,NL,0.0,0.0
+nn-NO,Norwegian Nynorsk,Norway,NO,nn,Latn,false,LTR,no,false,germanic,Indo-European,europe,northern_europe,Europe/Oslo,NOK,DD.MM.YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,NO,60.472,8.4689
+or-IN,Indo-European,India,IN,or,Orya,false,LTR,or,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+pa-IN,Indo-European,India,IN,pa,Guru,false,LTR,pa,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+pa-PK,Indo-European,Pakistan,PK,pa,Arab,true,RTL,pa,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,PK,0.0,0.0
+pl-PL,Indo-European,Poland,PL,pl,Latn,false,LTR,pl,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Eastern Europe,PL,0.0,0.0
+pt-AO,Indo-European,Angola,AO,pt,Latn,false,LTR,pt,false,Indo-European,Indo-European,africa,central_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Central Africa,AO,0.0,0.0
+pt-BR,Portuguese,Brazil,BR,pt,Latn,false,LTR,pt-br,true,romance,Indo-European,americas,south_america,America/Sao_Paulo,BRL,DD/MM/YYYY,24h,",",.,QWERTY,latin_extended,Americas,South America,BR,-14.235,-51.9253
+pt-MZ,Indo-European,Mozambique,MZ,pt,Latn,false,LTR,pt,false,Indo-European,Indo-European,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Africa,Eastern Africa,MZ,0.0,0.0
+pt-PT,Indo-European,Portugal,PT,pt,Latn,false,LTR,pt,false,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,PT,0.0,0.0
+rm-CH,Indo-European,Switzerland,CH,rm,Latn,false,LTR,rm,true,Indo-European,Indo-European,europe,western_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Western Europe,CH,0.0,0.0
+ro-RO,Indo-European,Romania,RO,ro,Latn,false,LTR,ro,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Eastern Europe,RO,0.0,0.0
+ru-RU,Indo-European,Russia,RU,ru,Cyrl,false,LTR,ru,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,native_script_major,Europe,Eastern Europe,RU,0.0,0.0
+sk-SK,Indo-European,Slovakia,SK,sk,Latn,false,LTR,sk,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Eastern Europe,SK,0.0,0.0
+sl-SI,Indo-European,Slovenia,SI,sl,Latn,false,LTR,sl,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,SI,0.0,0.0
+sq-AL,Indo-European,Albania,AL,sq,Latn,false,LTR,sq,true,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,AL,0.0,0.0
+sr-Cyrl-RS,Serbian,Serbia,RS,sr,Cyrl,false,LTR,sr,true,slavic,Indo-European,europe,southern_europe,Europe/Belgrade,RSD,DD.MM.YYYY,24h,",",.,QWERTY,native_script_major,Europe,Southern Europe,RS,44.0165,21.0059
+sr-Latn-RS,Indo-European,Serbia,RS,sr,Latn,false,LTR,sr,false,Indo-European,Indo-European,europe,southern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Southern Europe,RS,0.0,0.0
+sv-SE,Indo-European,Sweden,SE,sv,Latn,false,LTR,sv,true,Indo-European,Indo-European,europe,northern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,latin_extended,Europe,Northern Europe,SE,0.0,0.0
+sw-KE,Niger-Congo,Kenya,KE,sw,Latn,false,LTR,sw,true,Niger-Congo,Niger-Congo,africa,eastern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Eastern Africa,KE,0.0,0.0
+ta-IN,Dravidian,India,IN,ta,Taml,false,LTR,ta,true,Dravidian,Dravidian,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+te-IN,Dravidian,India,IN,te,Telu,false,LTR,te,true,Dravidian,Dravidian,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,IN,0.0,0.0
+th-TH,Tai-Kadai,Thailand,TH,th,Thai,false,LTR,th,true,Tai-Kadai,Tai-Kadai,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,South Eastern Asia,TH,0.0,0.0
+tl-PH,Austronesian,Philippines,PH,tl,Latn,false,LTR,tl,true,Austronesian,Austronesian,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,South Eastern Asia,PH,0.0,0.0
+tr-TR,Turkic,Turkey,TR,tr,Latn,false,LTR,tr,true,Turkic,Turkic,asia,western_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_extended,Asia,Western Asia,TR,0.0,0.0
+uk-UA,Indo-European,Ukraine,UA,uk,Cyrl,false,LTR,uk,true,Indo-European,Indo-European,europe,eastern_europe,UTC,USD,DD/MM/YYYY,24h,",", ,QWERTY,native_script_major,Europe,Eastern Europe,UA,0.0,0.0
+ur-PK,Indo-European,Pakistan,PK,ur,Arab,true,RTL,ur,true,Indo-European,Indo-European,asia,southern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,Southern Asia,PK,0.0,0.0
+uz-Latn-UZ,Turkic,Uzbekistan,UZ,uz,Latn,false,LTR,uz,true,Turkic,Turkic,asia,central_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Central Asia,UZ,0.0,0.0
+vi-VN,Austroasiatic,Vietnam,VN,vi,Latn,false,LTR,vi,true,Austroasiatic,Austroasiatic,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,native_script_major,Asia,South Eastern Asia,VN,0.0,0.0
+yo-NG,Niger-Congo,Nigeria,NG,yo,Latn,false,LTR,yo,true,Niger-Congo,Niger-Congo,africa,western_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Western Africa,NG,0.0,0.0
+zh-CN,Sino-Tibetan,China,CN,zh,Hans,false,LTR,zh-cn,true,Sino-Tibetan,Sino-Tibetan,asia,eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Eastern Asia,CN,0.0,0.0
+zh-HK,Sino-Tibetan,Hong Kong,HK,zh,Hant,false,LTR,zh-hk,true,Sino-Tibetan,Sino-Tibetan,asia,eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,Eastern Asia,HK,0.0,0.0
+zh-SG,Sino-Tibetan,Singapore,SG,zh,Hans,false,LTR,zh-sg,true,Sino-Tibetan,Sino-Tibetan,asia,south_eastern_asia,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Asia,South Eastern Asia,SG,0.0,0.0
+zh-TW,Chinese,Taiwan,TW,zh,Hant,false,LTR,zh-tw,false,sinitic,Sino-Tibetan,asia,eastern_asia,Asia/Taipei,TWD,YYYY/MM/DD,24h,.,",",QWERTY,native_script_major,Asia,Eastern Asia,TW,23.6978,120.9605
+zu-ZA,Niger-Congo,South Africa,ZA,zu,Latn,false,LTR,zu,true,Niger-Congo,Niger-Congo,africa,southern_africa,UTC,USD,DD/MM/YYYY,24h,.,",",QWERTY,latin_simple,Africa,Southern Africa,ZA,0.0,0.0

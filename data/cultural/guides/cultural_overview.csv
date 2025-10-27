@@ -1,0 +1,9 @@
+locale,cultural_values,communication_directness,communication_formality,humor_type,personal_space,greeting_style,digital_adoption,preferred_platforms,payment_methods
+fr-FR,"Savoir-vivre, Rationalité, Sophistication",Medium,High,Intellectual irony,Moderate,Handshake/kisses,High,"Google, YouTube, Facebook, Instagram, LinkedIn","Carte Bancaire, PayPal, Apple Pay, Lydia"
+en-US,"Individualism, Innovation, Directness",Very direct,Low-Medium,Self-deprecating,Large,Handshake with smile,Very High,"Google, Facebook, YouTube, Instagram, TikTok, X","Credit Card, PayPal, Apple Pay, Google Pay, Venmo"
+de-DE,"Efficiency, Precision, Directness",Direct,Medium,Observational,Moderate,Handshake,High,"Google, Facebook, YouTube, Instagram, LinkedIn","Credit Card, PayPal, Apple Pay, SEPA"
+es-ES,"Family, Tradition, Passion",Medium,Medium,Observational,Small,Handshake/kisses,High,"Google, Facebook, YouTube, Instagram, WhatsApp","Credit Card, PayPal, Apple Pay, Bizum"
+ja-JP,"Harmony, Respect, Precision",Indirect,High,Subtle,Small,Bow,Very High,"Google, YouTube, Twitter, Instagram, LINE","Credit Card, PayPal, Apple Pay, Konbini"
+zh-CN,"Harmony, Collectivism, Respect",Indirect,High,Subtle,Small,Nod,Very High,"WeChat, Weibo, Baidu, Douyin, QQ","Alipay, WeChat Pay, Credit Card"
+ar-SA,"Hospitality, Respect, Tradition",Medium,High,Observational,Moderate,Handshake,High,"Google, YouTube, Facebook, Instagram, Snapchat","Credit Card, PayPal, Apple Pay, STC Pay"
+ru-RU,"Directness, Resilience, Tradition",Direct,Medium,Observational,Moderate,Handshake,High,"Google, YouTube, VK, Instagram, Telegram","Credit Card, PayPal, Apple Pay, SberPay"
